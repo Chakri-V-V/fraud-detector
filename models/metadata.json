@@ -1,0 +1,48 @@
+{
+  "feature_names": [
+    "report_lag_days",
+    "claim_amount",
+    "attorney_involved",
+    "police_report",
+    "num_witnesses",
+    "prior_claims",
+    "policy_age_months",
+    "deductible",
+    "attorney_no_police",
+    "claim_per_policy_age",
+    "lag_x_attorney",
+    "high_claim",
+    "claim_zscore",
+    "policy_type_AUTO",
+    "policy_type_HEALTH",
+    "policy_type_HOME",
+    "policy_type_LIFE",
+    "incident_type_COLLISION",
+    "incident_type_FIRE",
+    "incident_type_INJURY",
+    "incident_type_THEFT",
+    "incident_type_WATER_DAMAGE"
+  ],
+  "numeric_feats": [
+    "report_lag_days",
+    "claim_amount",
+    "attorney_involved",
+    "police_report",
+    "num_witnesses",
+    "prior_claims",
+    "policy_age_months",
+    "deductible",
+    "attorney_no_police",
+    "claim_per_policy_age",
+    "lag_x_attorney",
+    "high_claim",
+    "claim_zscore"
+  ],
+  "cat_feats": [
+    "policy_type",
+    "incident_type"
+  ],
+  "threshold": 0.4,
+  "roc_auc": 1.0,
+  "pr_auc": 1.0
+}
